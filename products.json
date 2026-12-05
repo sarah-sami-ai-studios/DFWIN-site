@@ -1,7 +1,10 @@
 {
+  "schema_version": "2.0",
+  "generated_at": "2026-12-05T14:18:23.276Z",
   "products": [
     {
-      "product_id": "TECH-0001",
+      "product_id": "TEC-RWB-0001",
+      "legacy_id": "TECH-0001",
       "name": "RFID Wrist Bands",
       "category": "Technology",
       "subcategory": "RFID Wristbands",
@@ -11,6 +14,7 @@
         "Technology__RFID Wrist Bands 2.png"
       ],
       "short_description": "RFID wristbands for commercial hospitality and access-control applications. Product specifications require supplier confirmation.",
+      "full_description": "",
       "status": "Active",
       "applications": [
         "Hospitality",
@@ -24,11 +28,16 @@
         "cruise",
         "wristband"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "TECH-0002",
+      "product_id": "TEC-KEY-0001",
+      "legacy_id": "TECH-0002",
       "name": "Hotel Key Card",
       "category": "Technology",
       "subcategory": "Key Cards",
@@ -36,14 +45,20 @@
       "primary_image": "Technology__Hotel Key Card.png",
       "additional_images": [],
       "short_description": "Rectangular RFID Wallet Sized Door Entry and Ship Expense Card *Test*",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "TECH-0003",
+      "product_id": "TEC-FOB-0001",
+      "legacy_id": "TECH-0003",
       "name": "RFID Key Fob",
       "category": "Technology",
       "subcategory": "Key Fobs",
@@ -53,14 +68,20 @@
         "Technology__RFID Key Fob 2.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "MARI-0004",
+      "product_id": "MAR-ROP-0001",
+      "legacy_id": "MARI-0004",
       "name": "Mooring Rope JIUMAX",
       "category": "Marine",
       "subcategory": "Mooring Ropes",
@@ -68,6 +89,7 @@
       "primary_image": "Marine__Mooring Rope JIUMAX.png",
       "additional_images": [],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -79,11 +101,16 @@
         "marine",
         "line"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "MARI-0005",
+      "product_id": "MAR-SAF-0001",
+      "legacy_id": "MARI-0005",
       "name": "Life Jackets",
       "category": "Marine",
       "subcategory": "Life Jackets & Safety",
@@ -93,14 +120,20 @@
         "Marine__Life Jackets 2.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "MARI-0006",
+      "product_id": "MAR-ROP-0002",
+      "legacy_id": "MARI-0006",
       "name": "Mooring Rope Flex",
       "category": "Marine",
       "subcategory": "Mooring Ropes",
@@ -108,6 +141,7 @@
       "primary_image": "Marine__Mooring Rope Flex.png",
       "additional_images": [],
       "short_description": "Marine mooring rope product. Product specifications require supplier confirmation.",
+      "full_description": "",
       "status": "Active",
       "applications": [
         "Marine",
@@ -122,11 +156,16 @@
         "marine",
         "line"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "MARI-0007",
+      "product_id": "MAR-ROP-0003",
+      "legacy_id": "MARI-0007",
       "name": "Mooring Rope - KARAT MAXI",
       "category": "Marine",
       "subcategory": "Mooring Ropes",
@@ -134,6 +173,7 @@
       "primary_image": "Marine__Mooring Rope - KARAT MAXI.png",
       "additional_images": [],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -145,11 +185,16 @@
         "marine",
         "line"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "MARI-0008",
+      "product_id": "MAR-LGT-0001",
+      "legacy_id": "MARI-0008",
       "name": "LED Lights",
       "category": "Marine",
       "subcategory": "Marine Lighting",
@@ -160,14 +205,20 @@
         "Marine__LED Lights 3.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "MARI-0009",
+      "product_id": "MAR-ROP-0004",
+      "legacy_id": "MARI-0009",
       "name": "Mooring Rope Super Line",
       "category": "Marine",
       "subcategory": "Mooring Ropes",
@@ -175,6 +226,7 @@
       "primary_image": "Marine__Mooring Rope Super Line.png",
       "additional_images": [],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -186,11 +238,16 @@
         "marine",
         "line"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "MARI-0010",
+      "product_id": "MAR-SAF-0002",
+      "legacy_id": "MARI-0010",
       "name": "Life Jacket Light",
       "category": "Marine",
       "subcategory": "Life Jackets & Safety",
@@ -200,14 +257,20 @@
         "Marine__Life Jacket Light 2.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0011",
+      "product_id": "HOS-CAR-0001",
+      "legacy_id": "HOSP-0011",
       "name": "Laundry Cage",
       "category": "Hospitality",
       "subcategory": "Carts",
@@ -217,6 +280,7 @@
         "Hospitality__Laundry Cage 2.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -230,14 +294,19 @@
         "truck",
         "utility"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0012",
-      "name": "HOSP-0012",
+      "product_id": "HOS-CHI-0001",
+      "legacy_id": "HOSP-0012",
+      "name": "Melamine Green Edge Series 1",
       "category": "Hospitality",
-      "subcategory": "Hospitality",
+      "subcategory": "Chinaware",
       "slug": "hospitality-melamine-green-edge-series-1",
       "primary_image": "Hospitality__Melamine Green Edge Series 1 - 1.png",
       "additional_images": [
@@ -259,6 +328,7 @@
         "Hospitality__Melamine Green Edge Series 1 - 17.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -268,11 +338,16 @@
         "bowls",
         "tableware"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0013",
+      "product_id": "HOS-TRB-0001",
+      "legacy_id": "HOSP-0013",
       "name": "Trash Bins Series 1",
       "category": "Hospitality",
       "subcategory": "Trash Bins",
@@ -284,14 +359,20 @@
         "Hospitality__Trash Bins Series 1 4.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0014",
+      "product_id": "HOS-TRB-0002",
+      "legacy_id": "HOSP-0014",
       "name": "Trash Bins Series 2",
       "category": "Hospitality",
       "subcategory": "Trash Bins",
@@ -304,14 +385,20 @@
         "Hospitality__Trash Bins Series 2 - 5.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0015",
+      "product_id": "HOS-DRI-0001",
+      "legacy_id": "HOSP-0015",
       "name": "Color Changing Plastic Mugs",
       "category": "Hospitality",
       "subcategory": "Drinkware",
@@ -321,6 +408,7 @@
         "Hospitality__Color Changing Plastic Mugs 2.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -331,11 +419,16 @@
         "drinking",
         "vessels"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0016",
+      "product_id": "HOS-CAR-0002",
+      "legacy_id": "HOSP-0016",
       "name": "Compact Housekeeping Carts",
       "category": "Hospitality",
       "subcategory": "Carts",
@@ -346,6 +439,7 @@
         "Hospitality__Compact Housekeeping Carts 3.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -359,11 +453,16 @@
         "truck",
         "utility"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0017",
+      "product_id": "HOS-CAR-0003",
+      "legacy_id": "HOSP-0017",
       "name": "Luggage Cages Series 2",
       "category": "Hospitality",
       "subcategory": "Carts",
@@ -374,6 +473,7 @@
         "Hospitality__Luggage Cages Series 2 - 3.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -387,11 +487,16 @@
         "truck",
         "utility"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0018",
+      "product_id": "HOS-TRO-0001",
+      "legacy_id": "HOSP-0018",
       "name": "Two Tier Trolley",
       "category": "Hospitality",
       "subcategory": "Trolleys",
@@ -402,6 +507,7 @@
         "Hospitality__Two Tier Trolley 3.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -412,11 +518,16 @@
         "wheeled",
         "cart"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0019",
+      "product_id": "HOS-TRO-0002",
+      "legacy_id": "HOSP-0019",
       "name": "Three Shelf Trolley",
       "category": "Hospitality",
       "subcategory": "Trolleys",
@@ -424,6 +535,7 @@
       "primary_image": "Hospitality__Three Shelf Trolley.png",
       "additional_images": [],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -434,11 +546,16 @@
         "wheeled",
         "cart"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0020",
+      "product_id": "HOS-LIN-0001",
+      "legacy_id": "HOSP-0020",
       "name": "Plush Bath Towels",
       "category": "Hospitality",
       "subcategory": "Towels & Linens",
@@ -446,6 +563,7 @@
       "primary_image": "Hospitality__Plush Bath Towels.png",
       "additional_images": [],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -457,11 +575,16 @@
         "linens",
         "textile"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0021",
+      "product_id": "HOS-LIN-0002",
+      "legacy_id": "HOSP-0021",
       "name": "Plush Bath Towels Series 2",
       "category": "Hospitality",
       "subcategory": "Towels & Linens",
@@ -471,6 +594,7 @@
         "Hospitality__Plush Bath Towels Series 2 - 2.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -482,11 +606,16 @@
         "linens",
         "textile"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0022",
+      "product_id": "HOS-LIN-0003",
+      "legacy_id": "HOSP-0022",
       "name": "Plush Bath Towels Series",
       "category": "Hospitality",
       "subcategory": "Towels & Linens",
@@ -494,6 +623,7 @@
       "primary_image": "Hospitality__Plush Bath Towels Series 3.png",
       "additional_images": [],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -505,11 +635,16 @@
         "linens",
         "textile"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0023",
+      "product_id": "HOS-CAR-0004",
+      "legacy_id": "HOSP-0023",
       "name": "Bellman Carts",
       "category": "Hospitality",
       "subcategory": "Carts",
@@ -521,6 +656,7 @@
         "Hospitality__Bellman Carts 4.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -534,11 +670,16 @@
         "truck",
         "utility"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0024",
+      "product_id": "HOS-CAR-0005",
+      "legacy_id": "HOSP-0024",
       "name": "Flat Truck",
       "category": "Hospitality",
       "subcategory": "Carts",
@@ -549,6 +690,7 @@
         "Hospitality__Flat Truck 3.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -562,11 +704,16 @@
         "truck",
         "utility"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0025",
+      "product_id": "HOS-STB-0001",
+      "legacy_id": "HOSP-0025",
       "name": "Barricade",
       "category": "Hospitality",
       "subcategory": "Stanchions & Barriers",
@@ -574,14 +721,20 @@
       "primary_image": "Hospitality__Barricade.png",
       "additional_images": [],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0026",
+      "product_id": "HOS-SAF-0001",
+      "legacy_id": "HOSP-0026",
       "name": "Hotel Safe",
       "category": "Hospitality",
       "subcategory": "Hotel Safes",
@@ -594,6 +747,7 @@
         "Hospitality__Hotel Safe 5.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -602,11 +756,16 @@
         "locker",
         "in-room"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0027",
+      "product_id": "HOS-LGT-0001",
+      "legacy_id": "HOSP-0027",
       "name": "LED Lights",
       "category": "Hospitality",
       "subcategory": "Lighting",
@@ -617,14 +776,20 @@
         "Hospitality__LED Lights 3.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0028",
+      "product_id": "HOS-DRI-0002",
+      "legacy_id": "HOSP-0028",
       "name": "Light Up Glass",
       "category": "Hospitality",
       "subcategory": "Drinkware",
@@ -635,6 +800,7 @@
         "Hospitality__Light Up Glass 3.jpg"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -645,11 +811,16 @@
         "drinking",
         "vessels"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0029",
+      "product_id": "HOS-CHI-0002",
+      "legacy_id": "HOSP-0029",
       "name": "Chinaware - Yuanfeng 01",
       "category": "Hospitality",
       "subcategory": "Chinaware",
@@ -673,6 +844,7 @@
         "Hospitality__Chinaware - Yuanfeng 01 - 16.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -684,11 +856,16 @@
         "tableware",
         "dinnerware"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0030",
+      "product_id": "HOS-CAR-0006",
+      "legacy_id": "HOSP-0030",
       "name": "Linen Cart",
       "category": "Hospitality",
       "subcategory": "Carts",
@@ -699,6 +876,7 @@
         "Hospitality__Linen Cart 3.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -712,11 +890,16 @@
         "truck",
         "utility"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0031",
+      "product_id": "HOS-CAR-0007",
+      "legacy_id": "HOSP-0031",
       "name": "Speed Rack 7 Shelves",
       "category": "Hospitality",
       "subcategory": "Carts",
@@ -724,6 +907,7 @@
       "primary_image": "Hospitality__Speed Rack 7 Shelves.png",
       "additional_images": [],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -737,11 +921,16 @@
         "truck",
         "utility"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0032",
+      "product_id": "HOS-LIN-0004",
+      "legacy_id": "HOSP-0032",
       "name": "Plush Towels Series",
       "category": "Hospitality",
       "subcategory": "Towels & Linens",
@@ -752,6 +941,7 @@
         "Hospitality__Plush Towels Series 5.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -763,11 +953,16 @@
         "linens",
         "textile"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0033",
+      "product_id": "HOS-TRB-0003",
+      "legacy_id": "HOSP-0033",
       "name": "Trash Bins Series 1A",
       "category": "Hospitality",
       "subcategory": "Trash Bins",
@@ -779,14 +974,20 @@
         "Hospitality__Trash Bins Series 1A - 4.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0034",
+      "product_id": "HOS-CHI-0003",
+      "legacy_id": "HOSP-0034",
       "name": "Chinaware - yuanhui 02",
       "category": "Hospitality",
       "subcategory": "Chinaware",
@@ -798,6 +999,7 @@
         "Hospitality__Chinaware - yuanhui 02 - 4.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -809,11 +1011,16 @@
         "tableware",
         "dinnerware"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0035",
+      "product_id": "HOS-CAR-0008",
+      "legacy_id": "HOSP-0035",
       "name": "Linen Cart 2a",
       "category": "Hospitality",
       "subcategory": "Carts",
@@ -824,6 +1031,7 @@
         "Hospitality__Linen Cart 2a - 3.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -837,11 +1045,16 @@
         "truck",
         "utility"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0036",
+      "product_id": "HOS-LIN-0005",
+      "legacy_id": "HOSP-0036",
       "name": "Plush Towels",
       "category": "Hospitality",
       "subcategory": "Towels & Linens",
@@ -849,6 +1062,7 @@
       "primary_image": "Hospitality__Plush Towels 5.png",
       "additional_images": [],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -860,11 +1074,16 @@
         "linens",
         "textile"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0037",
+      "product_id": "HOS-MEL-0001",
+      "legacy_id": "HOSP-0037",
       "name": "Melamine White 1",
       "category": "Hospitality",
       "subcategory": "Melamine Dinnerware",
@@ -888,6 +1107,7 @@
         "Hospitality__Melamine White 1 - 16.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -897,11 +1117,16 @@
         "bowls",
         "tableware"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0038",
+      "product_id": "HOS-LIN-0006",
+      "legacy_id": "HOSP-0038",
       "name": "Pool Towel 1",
       "category": "Hospitality",
       "subcategory": "Towels & Linens",
@@ -911,6 +1136,7 @@
         "Hospitality__Pool Towel 1 2.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -922,11 +1148,16 @@
         "linens",
         "textile"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0039",
+      "product_id": "HOS-CAR-0009",
+      "legacy_id": "HOSP-0039",
       "name": "Slim Housekeeping Cart 1",
       "category": "Hospitality",
       "subcategory": "Carts",
@@ -937,6 +1168,7 @@
         "Hospitality__Slim Housekeeping Cart 1 3.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -950,11 +1182,16 @@
         "truck",
         "utility"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0040",
+      "product_id": "HOS-FLT-0001",
+      "legacy_id": "HOSP-0040",
       "name": "Flatware",
       "category": "Hospitality",
       "subcategory": "Flatware",
@@ -962,14 +1199,20 @@
       "primary_image": "Hospitality__Flatware 1.png",
       "additional_images": [],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0041",
+      "product_id": "HOS-STB-0002",
+      "legacy_id": "HOSP-0041",
       "name": "Fold up Stanchion",
       "category": "Hospitality",
       "subcategory": "Stanchions & Barriers",
@@ -979,14 +1222,20 @@
         "Hospitality__Fold up Stanchion 2.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0042",
+      "product_id": "HOS-HDR-0001",
+      "legacy_id": "HOSP-0042",
       "name": "Hair Dryer",
       "category": "Hospitality",
       "subcategory": "Hair Dryers",
@@ -996,14 +1245,20 @@
         "Hospitality__Hair Dryer 2.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0043",
+      "product_id": "HOS-CAR-0010",
+      "legacy_id": "HOSP-0043",
       "name": "Portable Utility Cart 2",
       "category": "Hospitality",
       "subcategory": "Carts",
@@ -1013,6 +1268,7 @@
         "Hospitality__Portable Utility Cart 2 2.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -1026,11 +1282,16 @@
         "truck",
         "utility"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0044",
+      "product_id": "HOS-LIN-0007",
+      "legacy_id": "HOSP-0044",
       "name": "Plush Hand Towels",
       "category": "Hospitality",
       "subcategory": "Towels & Linens",
@@ -1038,6 +1299,7 @@
       "primary_image": "Hospitality__Plush Hand Towels.png",
       "additional_images": [],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -1049,11 +1311,16 @@
         "linens",
         "textile"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0045",
+      "product_id": "HOS-CAR-0011",
+      "legacy_id": "HOSP-0045",
       "name": "Three Tier Cart",
       "category": "Hospitality",
       "subcategory": "Carts",
@@ -1064,6 +1331,7 @@
         "Hospitality__Three Tier Cart 3.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -1077,11 +1345,16 @@
         "truck",
         "utility"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0046",
+      "product_id": "HOS-LIN-0008",
+      "legacy_id": "HOSP-0046",
       "name": "Plush Wash Cloth",
       "category": "Hospitality",
       "subcategory": "Towels & Linens",
@@ -1089,6 +1362,7 @@
       "primary_image": "Hospitality__Plush Wash Cloth.png",
       "additional_images": [],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -1100,11 +1374,16 @@
         "linens",
         "textile"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0047",
+      "product_id": "HOS-MEL-0002",
+      "legacy_id": "HOSP-0047",
       "name": "Melamine White Series 2",
       "category": "Hospitality",
       "subcategory": "Melamine Dinnerware",
@@ -1128,6 +1407,7 @@
         "Hospitality__Melamine White Series 2 - 16.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -1137,11 +1417,16 @@
         "bowls",
         "tableware"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0048",
+      "product_id": "HOS-MEL-0003",
+      "legacy_id": "HOSP-0048",
       "name": "Melamine",
       "category": "Hospitality",
       "subcategory": "Melamine Dinnerware",
@@ -1156,6 +1441,7 @@
         "Hospitality__Melamine 7.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -1165,11 +1451,16 @@
         "bowls",
         "tableware"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0049",
+      "product_id": "HOS-REF-0001",
+      "legacy_id": "HOSP-0049",
       "name": "Mini Bar Fridge",
       "category": "Hospitality",
       "subcategory": "Refrigeration",
@@ -1179,6 +1470,7 @@
         "Hospitality__Mini Bar Fridge 2.png"
       ],
       "short_description": "Mini bar refrigerator for hospitality applications. Product specifications require supplier confirmation.",
+      "full_description": "",
       "status": "Active",
       "applications": [
         "Hotels",
@@ -1193,11 +1485,16 @@
         "refrigerator",
         "cooler"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0050",
+      "product_id": "HOS-LIN-0009",
+      "legacy_id": "HOSP-0050",
       "name": "Plush Towels 6 piece set",
       "category": "Hospitality",
       "subcategory": "Towels & Linens",
@@ -1205,6 +1502,7 @@
       "primary_image": "Hospitality__Plush Towels 6 piece set.png",
       "additional_images": [],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -1216,11 +1514,16 @@
         "linens",
         "textile"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0051",
+      "product_id": "HOS-LIN-0010",
+      "legacy_id": "HOSP-0051",
       "name": "Plush Towel Set 3 x",
       "category": "Hospitality",
       "subcategory": "Towels & Linens",
@@ -1228,6 +1531,7 @@
       "primary_image": "Hospitality__Plush Towel Set 3 x 2.png",
       "additional_images": [],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -1239,11 +1543,16 @@
         "linens",
         "textile"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0052",
+      "product_id": "HOS-CHI-0004",
+      "legacy_id": "HOSP-0052",
       "name": "Chinaware - yuanhua 02",
       "category": "Hospitality",
       "subcategory": "Chinaware",
@@ -1270,6 +1579,7 @@
         "Hospitality__Chinaware - yuanhua 02 - 19.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -1281,11 +1591,16 @@
         "tableware",
         "dinnerware"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0053",
+      "product_id": "HOS-DRI-0003",
+      "legacy_id": "HOSP-0053",
       "name": "Light Changing Glass",
       "category": "Hospitality",
       "subcategory": "Drinkware",
@@ -1295,6 +1610,7 @@
         "Hospitality__Light Changing Glass 2.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -1305,11 +1621,16 @@
         "drinking",
         "vessels"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0054",
+      "product_id": "HOS-DRI-0004",
+      "legacy_id": "HOSP-0054",
       "name": "Light Changing Cups",
       "category": "Hospitality",
       "subcategory": "Drinkware",
@@ -1319,6 +1640,7 @@
         "Hospitality__Light Changing Cups 2.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -1329,11 +1651,16 @@
         "drinking",
         "vessels"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0055",
+      "product_id": "HOS-TRO-0003",
+      "legacy_id": "HOSP-0055",
       "name": "Bus Trolley",
       "category": "Hospitality",
       "subcategory": "Trolleys",
@@ -1343,6 +1670,7 @@
         "Hospitality__Bus Trolley 2.png"
       ],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -1353,11 +1681,16 @@
         "wheeled",
         "cart"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0056",
+      "product_id": "HOS-CAR-0012",
+      "legacy_id": "HOSP-0056",
       "name": "Speed Rack 3 Shelves",
       "category": "Hospitality",
       "subcategory": "Carts",
@@ -1365,6 +1698,7 @@
       "primary_image": "Hospitality__Speed Rack 3 Shelves.png",
       "additional_images": [],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -1378,11 +1712,16 @@
         "truck",
         "utility"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0057",
+      "product_id": "HOS-LIN-0011",
+      "legacy_id": "HOSP-0057",
       "name": "Plush Towels Double Stack x",
       "category": "Hospitality",
       "subcategory": "Towels & Linens",
@@ -1390,6 +1729,7 @@
       "primary_image": "Hospitality__Plush Towels Double Stack x 6.png",
       "additional_images": [],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -1401,11 +1741,16 @@
         "linens",
         "textile"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     },
     {
-      "product_id": "HOSP-0058",
+      "product_id": "HOS-TRO-0004",
+      "legacy_id": "HOSP-0058",
       "name": "Butler Trolley",
       "category": "Hospitality",
       "subcategory": "Trolleys",
@@ -1413,6 +1758,7 @@
       "primary_image": "Hospitality__Butler Trolley 1.jpg",
       "additional_images": [],
       "short_description": "",
+      "full_description": "",
       "status": "Active",
       "applications": [],
       "search_keywords": [
@@ -1423,82 +1769,13 @@
         "wheeled",
         "cart"
       ],
+      "manufacturer_part_number": "",
+      "customer_part_number": "",
+      "gtin": "",
+      "unspsc": "",
       "pdf_spec_url": "",
       "request_quote_url": "solution-portal.html?action=consult"
     }
   ],
-  "specifications": [
-    {
-      "product_id": "TECH-0001",
-      "specification": "RFID technology",
-      "value": "TBD",
-      "unit": "",
-      "display_order": 10,
-      "public": true
-    },
-    {
-      "product_id": "TECH-0001",
-      "specification": "Customization",
-      "value": "TBD",
-      "unit": "",
-      "display_order": 20,
-      "public": true
-    },
-    {
-      "product_id": "TECH-0001",
-      "specification": "Minimum Order Quantity",
-      "value": "TBD",
-      "unit": "",
-      "display_order": 30,
-      "public": true
-    },
-    {
-      "product_id": "HOSP-0049",
-      "specification": "Capacity",
-      "value": "TBD",
-      "unit": "",
-      "display_order": 10,
-      "public": true
-    },
-    {
-      "product_id": "HOSP-0049",
-      "specification": "Voltage",
-      "value": "TBD",
-      "unit": "",
-      "display_order": 20,
-      "public": true
-    },
-    {
-      "product_id": "HOSP-0049",
-      "specification": "Dimensions",
-      "value": "TBD",
-      "unit": "",
-      "display_order": 30,
-      "public": true
-    },
-    {
-      "product_id": "MARI-0006",
-      "specification": "Construction",
-      "value": "TBD",
-      "unit": "",
-      "display_order": 10,
-      "public": true
-    },
-    {
-      "product_id": "MARI-0006",
-      "specification": "Diameter range",
-      "value": "TBD",
-      "unit": "",
-      "display_order": 20,
-      "public": true
-    },
-    {
-      "product_id": "MARI-0006",
-      "specification": "Certification / standard",
-      "value": "TBD",
-      "unit": "",
-      "display_order": 30,
-      "public": true
-    }
-  ]
+  "specifications": []
 }
